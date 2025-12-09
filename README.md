@@ -1,6 +1,6 @@
 # exercisweek4
 
-A new Flutter project.
+Hãy Bấm Vào image_test_app để xem demo liệu app khi chạy
 
 ## Getting Started
 
